@@ -1,8 +1,5 @@
 # Changelog - Version 7.0
 
-> **Status: in development.** This document tracks changes landing on the `7.0` branch.
-> Nothing here is released yet, and the contents may still change.
-
 Version 7.0 makes two changes: side effects move from the **state** to the **transition**, and a
 machine is now defined by an **enum**.
 
@@ -321,9 +318,6 @@ needed: every case of the enum is a state of the machine, and anything else is a
 ### ByJG dependencies
 
 - `byjg/serializer` is now `^7.0`.
-
-While 7.0 is unreleased these resolve to `7.0.x-dev` from each component's
-`7.0` branch, via `minimum-stability: dev` with `prefer-stable: true`.
 
 ## Toolchain
 

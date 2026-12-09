@@ -340,10 +340,10 @@ $machine = FiniteStateMachine::createMachine(Stock::class)
     ->addTransitions($transitions);
 ```
 
-### Get possible states from a specific state
+### Get the possible transitions from a specific state
 
 ```php
-$stateMachine->possibleTransitions(Letter::A);
+$stateMachine->possibleTransitions(Letter::A);   // Transition[]: A -> B, A -> C
 ```
 
 ### Get the State object
