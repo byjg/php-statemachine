@@ -143,15 +143,15 @@ This returns an array of `Transition` objects representing all valid transitions
 Retrieve the `State` object a reference names:
 
 ```php
-$state = $stateMachine->state(OrderState::OutOfStock);
-$state = $stateMachine->state('OUT_OF_STOCK');   // the same state
+$state = $stateMachine->state(OrderState::Paid);
+$state = $stateMachine->state('PAID');   // the same state
 ```
 
 This cannot fail: every case of the enum is a state of the machine, and a reference that names
 no case raises a `TransitionException`. There is no "does this state exist" question left to ask.
 
 :::note
-State names are compared uppercased, so `'out_of_stock'` and `'OUT_OF_STOCK'` name the same
+State names are compared uppercased, so `'paid'` and `'PAID'` name the same
 state — and so does an enum whose case values are not uppercase.
 :::
 
